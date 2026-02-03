@@ -1,0 +1,72 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USUARIO\\OneDrive\\Documentos\\1. Personales\\Desarrolo de Software\\C#_part2\\Ejercicios_JCZ\\EjerciciosLogica\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F77E27B4-E6F1-4635-BEE6-1B154E9ECAFB}|..\\SalarioNeto\\SalarioNeto.csproj|c:\\users\\usuario\\onedrive\\documentos\\1. personales\\desarrolo de software\\c#_part2\\ejercicios_jcz\\salarioneto\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39DD0E6E-506A-49C9-8563-CD0EA169A2FE}|..\\Descuentos\\Descuentos.csproj|c:\\users\\usuario\\onedrive\\documentos\\1. personales\\desarrolo de software\\c#_part2\\ejercicios_jcz\\descuentos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10E62D08-910E-42E3-A1CB-7F05BDBDE6DE}|..\\Comision_Part2\\Comision_Part2.csproj|c:\\users\\usuario\\onedrive\\documentos\\1. personales\\desarrolo de software\\c#_part2\\ejercicios_jcz\\comision_part2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\OneDrive\\Documentos\\1. Personales\\Desarrolo de Software\\C#_part2\\Ejercicios_JCZ\\SalarioNeto\\Program.cs",
+              "RelativeDocumentMoniker": "..\\SalarioNeto\\Program.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\OneDrive\\Documentos\\1. Personales\\Desarrolo de Software\\C#_part2\\Ejercicios_JCZ\\SalarioNeto\\Program.cs",
+              "RelativeToolTip": "..\\SalarioNeto\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T01:22:11.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\OneDrive\\Documentos\\1. Personales\\Desarrolo de Software\\C#_part2\\Ejercicios_JCZ\\Comision_Part2\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Comision_Part2\\Program.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\OneDrive\\Documentos\\1. Personales\\Desarrolo de Software\\C#_part2\\Ejercicios_JCZ\\Comision_Part2\\Program.cs",
+              "RelativeToolTip": "..\\Comision_Part2\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T01:25:44.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\OneDrive\\Documentos\\1. Personales\\Desarrolo de Software\\C#_part2\\Ejercicios_JCZ\\Descuentos\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Descuentos\\Program.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\OneDrive\\Documentos\\1. Personales\\Desarrolo de Software\\C#_part2\\Ejercicios_JCZ\\Descuentos\\Program.cs",
+              "RelativeToolTip": "..\\Descuentos\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T02:56:11.249Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

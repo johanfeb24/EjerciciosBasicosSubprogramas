@@ -1,0 +1,7 @@
+C:\Users\USUARIO\OneDrive\Documentos\1. Personales\Desarrolo de Software\C#_part2\Ejercicios_JCZ\NominaSencilla\bin\Debug\NominaSencilla.exe.config
+C:\Users\USUARIO\OneDrive\Documentos\1. Personales\Desarrolo de Software\C#_part2\Ejercicios_JCZ\NominaSencilla\bin\Debug\NominaSencilla.exe
+C:\Users\USUARIO\OneDrive\Documentos\1. Personales\Desarrolo de Software\C#_part2\Ejercicios_JCZ\NominaSencilla\bin\Debug\NominaSencilla.pdb
+C:\Users\USUARIO\OneDrive\Documentos\1. Personales\Desarrolo de Software\C#_part2\Ejercicios_JCZ\NominaSencilla\obj\Debug\NominaSencilla.csproj.AssemblyReference.cache
+C:\Users\USUARIO\OneDrive\Documentos\1. Personales\Desarrolo de Software\C#_part2\Ejercicios_JCZ\NominaSencilla\obj\Debug\NominaSencilla.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\OneDrive\Documentos\1. Personales\Desarrolo de Software\C#_part2\Ejercicios_JCZ\NominaSencilla\obj\Debug\NominaSencilla.exe
+C:\Users\USUARIO\OneDrive\Documentos\1. Personales\Desarrolo de Software\C#_part2\Ejercicios_JCZ\NominaSencilla\obj\Debug\NominaSencilla.pdb

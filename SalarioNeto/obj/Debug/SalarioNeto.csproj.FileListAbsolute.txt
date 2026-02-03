@@ -1,0 +1,7 @@
+C:\Users\USUARIO\OneDrive\Documentos\1. Personales\Desarrolo de Software\C#_part2\Ejercicios_JCZ\SalarioNeto\bin\Debug\SalarioNeto.exe.config
+C:\Users\USUARIO\OneDrive\Documentos\1. Personales\Desarrolo de Software\C#_part2\Ejercicios_JCZ\SalarioNeto\bin\Debug\SalarioNeto.exe
+C:\Users\USUARIO\OneDrive\Documentos\1. Personales\Desarrolo de Software\C#_part2\Ejercicios_JCZ\SalarioNeto\bin\Debug\SalarioNeto.pdb
+C:\Users\USUARIO\OneDrive\Documentos\1. Personales\Desarrolo de Software\C#_part2\Ejercicios_JCZ\SalarioNeto\obj\Debug\SalarioNeto.csproj.AssemblyReference.cache
+C:\Users\USUARIO\OneDrive\Documentos\1. Personales\Desarrolo de Software\C#_part2\Ejercicios_JCZ\SalarioNeto\obj\Debug\SalarioNeto.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\OneDrive\Documentos\1. Personales\Desarrolo de Software\C#_part2\Ejercicios_JCZ\SalarioNeto\obj\Debug\SalarioNeto.exe
+C:\Users\USUARIO\OneDrive\Documentos\1. Personales\Desarrolo de Software\C#_part2\Ejercicios_JCZ\SalarioNeto\obj\Debug\SalarioNeto.pdb
